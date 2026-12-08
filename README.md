@@ -2,6 +2,8 @@
 
 A single-page gym training program tracker. It lays out my two-day program (back and shoulders, then chest and arms): each exercise with its sets, a short note on form, and a weight field. Your weights save automatically in the browser, so there is no account and no server.
 
+> **Note:** This was my personal gym helper, the first version I built for my own training. The current app is [Gym-Tracker-Pro](https://github.com/ahmedyasser-swe/Gym-Tracker-Pro), live at https://gym-tracker-pro-eight.vercel.app.
+
 **Live app:** https://gym-ahmed-yasser.vercel.app
 
 ## Features
